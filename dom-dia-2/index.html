@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intro al DOM</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; }
+        .caja {
+            width: 100px;
+            height: 100px;
+            background-color: lightblue;
+            margin: 10px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>Manipulando el DOM con JS</h1>
+    
+    <div id="miCaja" class="caja">Caja</div>
+    
+    <button id="btnCambiarColor">Cambiar Color</button>
+    <button id="btnCambiarTexto">Cambiar Texto</button>
+
+    <!-- Calculadora básica: etiquetas y botones -->
+    <section id="calculadora" style="margin-top:18px">
+        <h2>Calculadora básica</h2>
+        <label for="calc-a">Valor A</label>
+        <input id="calc-a" type="number" step="any" placeholder="Ej. 5">
+
+        <label for="calc-b">Valor B</label>
+        <input id="calc-b" type="number" step="any" placeholder="Ej. 3">
+
+        <div style="margin-top:8px">
+            <button id="calc-sumar">+</button>
+            <button id="calc-restar">-</button>
+            <button id="calc-multiplicar">×</button>
+            <button id="calc-dividir">÷</button>
+            <button id="calc-limpiar">Limpiar</button>
+        </div>
+
+        <div id="calc-resultado" style="margin-top:10px">Resultado: <span id="calc-valor">—</span></div>
+    </section>
+
+    <script src="dom.js"></script>
+</body>
+</html>

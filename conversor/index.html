@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Conversor Celsius → Fahrenheit</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    label { display:block; margin-top:8px; }
+    input[type="number"] { width: 160px; padding:6px; margin-right:8px; }
+    button { padding:8px 12px; margin-top:10px; }
+    #resultado { margin-top:14px; font-weight:700; }
+    .error { color:#b00020; }
+  </style>
+</head>
+<body>
+  <h1>Conversor Celsius → Fahrenheit</h1>
+
+  <label for="celsius">Grados Celsius (°C):</label>
+  <input id="celsius" type="number" step="any" placeholder="Ej. 25">
+
+  <div>
+    <button id="btnConvertir">Convertir</button>
+    <button id="btnLimpiar">Limpiar</button>
+  </div>
+
+  <div id="resultado">Fahrenheit: <span id="valorF">—</span></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
